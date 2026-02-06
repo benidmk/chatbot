@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElektronikStore AI Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/session-indicator.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="chat-header">
+      <div class="header-content">
+        <div class="logo">
+          <div class="logo-icon">🤖</div>
+          <div>
+            <h1>ElektronikStore AI</h1>
+            <p class="subtitle">Tugas Akhir - RAG Architecture Demo</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <div class="session-info">
+            <span id="sessionIndicator" class="session-indicator" title="Click to view session details">
+              Session: ... | Messages: 0
+            </span>
+            <button onclick="clearSession()" class="clear-session-btn" title="Clear conversation history and start fresh">
+              🔄 Clear
+            </button>
+          </div>
+          <div class="status-indicator">
+            <span class="status-dot"></span>
+            <span class="status-text">Online</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Chat Container -->
+    <div class="chat-container">
+      <div class="messages-wrapper" id="messagesWrapper">
+        <!-- Welcome message -->
+        <div class="message assistant-message">
+          <div class="message-avatar">AI</div>
+          <div class="message-content">
+            <div class="message-text">
+              <p>Halo! 👋 Selamat datang di <strong>ElektronikStore AI Assistant</strong></p>
+              <p>Saya adalah asisten AI dengan arsitektur <strong>RAG (Retrieval-Augmented Generation)</strong> yang siap membantu Anda dengan:</p>
+              <ul>
+                <li>📱 Rekomendasi produk elektronik</li>
+                <li>🔍 Cek stok dan harga real-time</li>
+                <li>📦 Lacak pesanan</li>
+                <li>🛡️ Info garansi dan service</li>
+                <li>🔧 Troubleshooting teknis</li>
+              </ul>
+              <p>Silakan tanyakan apapun seputar elektronik! 😊</p>
+            </div>
+            <div class="message-metadata">
+              <span class="timestamp">Sekarang</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Typing Indicator (hidden by default) -->
+      <div class="typing-indicator" id="typingIndicator" style="display: none;">
+        <div class="message-avatar">AI</div>
+        <div class="typing-dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="input-area">
+      <div class="quick-replies" id="quickReplies">
+        <button class="quick-reply-btn" data-message="Laptop harga 10 juta">💻 Laptop 10 Juta</button>
+        <button class="quick-reply-btn" data-message="Beda panel IPS vs OLED?">🖥️ IPS vs OLED</button>
+        <button class="quick-reply-btn" data-message="Cek stok ASUS TUF F15">📊 Cek Stok</button>
+        <button class="quick-reply-btn" data-message="Lacak pesanan ORD-00001">📦 Lacak Order</button>
+        <button class="quick-reply-btn" data-message="Kebijakan garansi gimana?">🛡️ Info Garansi</button>
+      </div>
+      
+      <form class="input-form" id="chatForm">
+        <input 
+          type="text" 
+          id="messageInput" 
+          placeholder="Ketik pertanyaan Anda di sini..." 
+          autocomplete="off"
+          maxlength="1000"
+        >
+        <button type="submit" id="sendButton" class="send-button">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- Info Footer -->
+    <div class="info-footer">
+      <p>🔒 <strong>Guardrails Active</strong> • <strong>RAG Pipeline</strong> • <strong>AI Agents</strong></p>
+      <p class="info-text">Arsitektur: Input Validation → Intent Recognition → RAG/Tools → LLM → Output Validation</p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

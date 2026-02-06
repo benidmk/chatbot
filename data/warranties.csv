@@ -1,0 +1,51 @@
+serial_number,product_id,product_name,customer_name,purchase_date,warranty_period_months,expiry_date,status,remaining_days,service_center,service_phone,service_address,notes
+SN-LP-001-2024,laptop-001,ASUS TUF Gaming F15,Budi Santoso,2024-06-15,24,2026-06-15,active,504,ASUS Service Center Jakarta,021-12345678,"Jl. Sudirman Kav. 52-53, Jakarta Pusat",Standard warranty coverage
+SN-SM-001-2024,smartphone-001,iPhone 15 Pro Max,Ahmad Hidayat,2024-08-20,12,2025-08-20,expired,0,iBox Service Center,021-87654321,"Plaza Indonesia Level 5, Jakarta",Warranty expired - can extend with AppleCare
+SN-MN-001-2024,monitor-001,LG 27" UltraGear Gaming,Siti Rahayu,2024-12-05,24,2026-12-05,active,676,LG Service Center Surabaya,031-23456789,"Jl. HR Muhammad No. 45, Surabaya",Panel warranty included
+SN-LP-002-2024,laptop-007,ASUS ROG Strix G15,Lina Marlina,2024-10-15,24,2026-10-15,active,625,ASUS Service Center Yogyakarta,0274-12345678,"Jl. Magelang Km 5, Yogyakarta",ROG Premium Support
+SN-SM-002-2024,smartphone-005,Samsung Galaxy S24 Ultra,Rizki Pratama,2024-11-01,12,2025-11-01,active,312,Samsung Service Center Jakarta,021-34567890,"Grand Indonesia, Jakarta",Samsung Care+ eligible
+SN-TB-001-2024,tablet-001,iPad Pro 12.9 M2,Maya Kartika,2024-07-10,12,2025-07-10,expired,0,iBox Service Center Bali,0361-12345678,"Beachwalk Shopping Center, Bali",Can purchase AppleCare+ within 60 days
+SN-LP-003-2024,laptop-019,MacBook Air M2,Hendra Wijaya,2024-09-20,12,2025-09-20,active,270,iBox Service Center Makassar,0411-23456789,"TP Mall Makassar, Sulawesi Selatan",Standard Apple warranty
+SN-CM-001-2024,camera-001,Canon EOS R6 Mark II,Putri Wulandari,2024-05-12,12,2025-05-12,expired,0,Canon Image Square Jakarta,021-45678901,"Pacific Place Mall, Jakarta",Extended warranty available for purchase
+SN-SM-003-2024,smartphone-011,Xiaomi 14 Pro,Andi Setiawan,2024-12-01,12,2025-12-01,active,342,Xiaomi Service Center Surabaya,031-34567890,"Tunjungan Plaza 4, Surabaya",Mi Care warranty
+SN-LP-004-2025,laptop-009,Lenovo Legion 5 Pro,Sri Rahayu,2025-01-05,24,2027-01-05,active,737,Lenovo Service Center Semarang,024-12345678,"Paragon Mall Semarang, Jawa Tengah",Legion Ultimate Support
+SN-MN-002-2024,monitor-013,ASUS ROG Swift PG279QM,Fajar Nugroho,2024-06-25,36,2027-06-25,active,878,ASUS Service Center Medan,061-23456789,"Sun Plaza Medan, Sumatera Utara",3-year premium warranty
+SN-SM-004-2024,smartphone-022,Google Pixel 8 Pro,Rudi Hermawan,2024-10-08,12,2025-10-08,active,288,Google Authorized Service,021-56789012,"Senayan City Mall, Jakarta",Preferred Care available
+SN-LP-005-2024,laptop-004,HP Victus 15,Nina Kusuma,2024-11-15,12,2025-11-15,active,326,HP Service Center Jakarta,021-67890123,"Gandaria City Mall, Jakarta",Care Pack eligible
+SN-HD-001-2024,headphone-001,Sony WH-1000XM5,Bambang Santoso,2024-08-30,12,2025-08-30,expired,0,Sony Service Center Surabaya,031-45678901,"Galaxy Mall Surabaya, Jawa Timur",Standard consumer warranty
+SN-TW-001-2024,tws-001,Apple AirPods Pro 2,Doni Prasetyo,2024-12-10,12,2025-12-10,active,351,iBox Service Center Bandung,022-12345678,"Paris van Java Mall, Bandung",Apple limited warranty
+SN-SM-005-2024,smartphone-016,OPPO Find X7 Ultra,Eka Wijaya,2024-09-05,12,2025-09-05,active,255,OPPO Service Center Surabaya,031-56789012,"Pakuwon Mall Surabaya, Jawa Timur",Extended warranty purchasable
+SN-LP-006-2024,laptop-012,ASUS VivoBook Pro 15,Fitri Handayani,2024-07-20,12,2025-07-20,expired,0,ASUS Service Center Solo,0271-23456789,"The Park Solo, Jawa Tengah",Warranty renewal available
+SN-MN-003-2024,monitor-016,Dell UltraSharp U2723DE,Gani Saputra,2024-10-22,36,2027-10-22,active,998,Dell Service Center Jakarta,021-78901234,"Menara BCA, Jakarta",3-year ProSupport included
+SN-SM-006-2024,smartphone-024,OnePlus 12,Hani Lestari,2024-11-20,12,2025-11-20,active,331,OnePlus Service Center Medan,061-34567890,"Cambridge City Square, Medan",Red Cable Care available
+SN-LP-007-2024,laptop-031,ASUS ROG Zephyrus G14,Indra Kurniawan,2024-06-05,24,2026-06-05,active,494,ASUS Service Center Bali,0361-23456789,"Mall Bali Galeria, Denpasar",ROG Elite warranty
+SN-CM-002-2024,camera-004,Sony A7 IV,Joko Widodo,2024-05-28,12,2025-05-28,expired,0,Sony Service Center Yogyakarta,0274-23456789,"Ambarrukmo Plaza, Yogyakarta",Professional support available
+SN-SM-007-2024,smartphone-013,Xiaomi 13T Pro,Kartika Sari,2024-12-15,12,2025-12-15,active,356,Xiaomi Service Center Bandung,022-23456789,"BTC Fashion Mall, Bandung",Mi Care included
+SN-LP-008-2024,laptop-017,ASUS ZenBook 14,Lukman Hakim,2024-09-10,12,2025-09-10,active,260,ASUS Service Center Jakarta Selatan,021-89012345,"Pondok Indah Mall, Jakarta",Standard warranty
+SN-TW-002-2024,tws-002,Sony WF-1000XM5,Mega Putri,2024-08-15,12,2025-08-15,expired,0,Sony Service Center Surabaya,031-67890123,"Ciputra World Surabaya, Jawa Timur",Warranty extension available
+SN-SM-008-2024,smartphone-029,Asus ROG Phone 8 Pro,Nanda Wijaya,2024-11-25,12,2025-11-25,active,336,ASUS Service Center Semarang,024-23456789,"Ciputra Mall Semarang, Jawa Tengah",ROG Phone warranty
+SN-LP-009-2024,laptop-020,MacBook Pro 14 M3,Olivia Marlina,2024-10-01,12,2025-10-01,active,281,iBox Service Center Medan,061-45678901,"Centre Point Medan, Sumatera Utara",Apple limited warranty
+SN-SM-009-2024,smartphone-019,Vivo X100 Pro,Tono Hermawan,2024-12-20,12,2025-12-20,active,361,Vivo Service Center Jakarta,021-90123456,"Central Park Mall, Jakarta",Extended care available
+SN-LP-010-2024,laptop-006,Dell G15 Gaming,Umar Bakri,2024-08-05,12,2025-08-05,expired,0,Dell Service Center Bandung,022-34567890,"Istana Plaza Bandung, Jawa Barat",Premium support purchasable
+SN-CM-003-2024,camera-010,Fujifilm X-T5,Vina Kartika,2024-06-10,12,2025-06-10,expired,0,Fujifilm Service Center Yogyakarta,0274-34567890,"Hartono Mall Yogyakarta, DI Yogyakarta",Extended warranty available
+SN-SM-010-2024,smartphone-025,OnePlus 12R,Wawan Setiawan,2024-11-05,12,2025-11-05,active,316,OnePlus Service Center Surabaya,031-78901234,"Galaxy Mall Surabaya, Jawa Timur",Red Cable Club benefits
+SN-LP-011-2024,laptop-037,Lenovo Legion Slim 5,Xena Wijaya,2024-09-25,24,2026-09-25,active,610,Lenovo Service Center Bali,0361-34567890,"Level 21 Mall, Denpasar",Legion warranty + support
+SN-TW-003-2024,tws-003,Samsung Galaxy Buds2 Pro,Yudi Prasetyo,2024-07-15,12,2025-07-15,expired,0,Samsung Service Center Semarang,024-34567890,"Java Mall Semarang, Jawa Tengah",Samsung Care+ available
+SN-SM-011-2024,smartphone-031,Sony Xperia 1 V,Zara Lestari,2024-12-25,12,2025-12-25,active,366,Sony Service Center Medan,061-56789012,"Plaza Medan Fair, Sumatera Utara",Xperia Care included
+SN-LP-012-2024,laptop-005,MSI Katana GF66,Ardi Nugroho,2024-08-20,24,2026-08-20,active,569,MSI Service Center Bandung,022-45678901,"BEC Bandung, Jawa Barat",2-year gaming warranty
+SN-MN-004-2024,monitor-003,ASUS TUF Gaming VG27AQ,Bella Handayani,2024-10-10,36,2027-10-10,active,986,ASUS Service Center Yogyakarta,0274-45678901,"Jogja City Mall, DI Yogyakarta",3-year TUF warranty
+SN-SM-012-2024,smartphone-035,Honor Magic6 Pro,Candra Wijaya,2024-11-10,12,2025-11-10,active,321,Honor Service Center Surabaya,031-89012345,"TP 6 Surabaya, Jawa Timur",Magic Care available
+SN-LP-013-2024,laptop-013,Acer Swift X,Dian Pertiwi,2024-09-15,12,2025-09-15,active,265,Acer Service Center Yogyakarta,0274-56789012,"Ambarrukmo Plaza, DI Yogyakarta",International warranty
+SN-HD-002-2024,headphone-006,Beats Studio Pro,Eko Saputra,2024-12-05,12,2025-12-05,active,346,Apple Authorized Service,022-56789012,"TSM Bandung, Jawa Barat",Apple limited warranty
+SN-SM-013-2024,smartphone-009,Samsung Galaxy A54,Fina Kusuma,2024-08-10,12,2025-08-10,expired,0,Samsung Service Center Bandung,022-67890123,"23 Paskal Shopping Center, Bandung",Warranty extendable
+SN-LP-014-2024,laptop-032,Razer Blade 15,Gita Marlina,2024-06-20,12,2025-06-20,expired,0,Razer Service Center Surabaya,031-90123456,"Grand City Mall Surabaya, Jawa Timur",Elite warranty upgrade available
+SN-CM-004-2024,camera-005,Sony A7C,Haris Setiawan,2024-07-05,12,2025-07-05,expired,0,Sony Service Center Solo,0271-34567890,"Solo Grand Mall, Jawa Tengah",Professional care available
+SN-SM-014-2024,smartphone-033,Nothing Phone 2,Ika Rahayu,2024-11-15,12,2025-11-15,active,326,Nothing Official Service,021-01234567,"Plaza Senayan, Jakarta",Community warranty support
+SN-LP-015-2024,laptop-023,Dell XPS 13,Jaka Pratama,2024-10-05,12,2025-10-05,active,286,Dell Service Center Jakarta,021-12345679,"Kota Kasablanka, Jakarta",Premium support included
+SN-MN-005-2024,monitor-015,MSI MAG321UPX,Kiki Lestari,2024-06-30,36,2027-06-30,active,883,MSI Service Center Medan,061-67890123,"Sun Plaza Medan, Sumatera Utara",3-year monitor warranty
+SN-SM-015-2024,smartphone-026,Realme GT 5 Pro,Lukman Hidayat,2024-12-12,12,2025-12-12,active,353,Realme Service Center Bandung,022-78901234,"Ciwalk Bandung, Jawa Barat",Realme Care available
+SN-LP-016-2024,laptop-014,Lenovo ThinkBook 15,Maya Kartika,2024-09-01,12,2025-09-01,active,251,Lenovo Service Center Yogyakarta,0274-67890123,"Jogja City Mall, DI Yogyakarta",ThinkShield protection
+SN-TW-004-2024,tws-006,Nothing Ear (2),Niko Prasetyo,2024-08-25,12,2025-08-25,expired,0,Nothing Service Center,024-45678901,"Paragon Mall Semarang, Jawa Tengah",Standard warranty
+SN-SM-016-2024,smartphone-020,Vivo V30 Pro,Olin Wijaya,2024-11-20,12,2025-11-20,active,331,Vivo Service Center Surabaya,031-01234567,"Pakuwon Mall Surabaya, Jawa Timur",Vivo Care+ purchasable
+SN-LP-017-2024,laptop-039,HP Omen 16,Putri Handayani,2024-10-15,24,2026-10-15,active,625,HP Service Center Bali,0361-45678901,"Beachwalk Bali, Denpasar",Omen Care Pack included
+SN-CM-005-2024,camera-011,Fujifilm X-S20,Qori Saputra,2024-05-20,12,2025-05-20,expired,0,Fujifilm Service Center Bandung,022-89012345,"BIP Bandung, Jawa Barat",Warranty renewal option

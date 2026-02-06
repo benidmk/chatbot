@@ -1,0 +1,93 @@
+[
+  {
+    "userMessage": "halo",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "ragUsed": true,
+    "toolUsed": null,
+    "retrievedDocs": 0,
+    "citationCount": 0,
+    "response": "Halo Kak! Selamat datang di **ElektronikStore** 👋\n\nSaya adalah asisten AI yang siap membantu Kakak dengan:\n\n📱 **Rekomendasi Produk** - Laptop, smartphone, monitor, dll\n🔍 **Cek Stok & Harga** - Info ketersediaan produk\n📦 **Lacak Pesanan** - Status pengiriman\n🛡️ **Garansi & Service** - Klaim garansi dan troubleshooting\n📋 **Kebijakan** - Retur, pengiriman, pembayaran\n\nAda yang bisa saya bantu hari ini? 😊",
+    "latency": 1670,
+    "success": true,
+    "timestamp": "2026-02-03T13:47:26.611Z"
+  },
+  {
+    "userMessage": "saya mau cari laptop 10 juta",
+    "intent": "product_search",
+    "confidence": 0.9,
+    "ragUsed": false,
+    "toolUsed": "search_products",
+    "retrievedDocs": 0,
+    "citationCount": 0,
+    "response": "🔍 **Hasil Pencarian Produk**:\n\nSaya menemukan 5 produk yang cocok:\n\n**Acer Nitro 5**\n💰 Rp 9.999.000\n📦 Stok: 12 unit\n📝 Intel Core i5-11400H, 8GB DDR4...\n\n**HP ProBook 450 G9**\n💰 Rp 9.999.000\n📦 Stok: 11 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\n**HP Pavilion Gaming**\n💰 Rp 9.499.000\n📦 Stok: 6 unit\n📝 AMD Ryzen 5 5600H, 16GB DDR4...\n\n**MSI GF63 Thin**\n💰 Rp 8.999.000\n📦 Stok: 7 unit\n📝 Intel Core i5-11400H, 8GB DDR4...\n\n**Acer TravelMate P2**\n💰 Rp 8.499.000\n📦 Stok: 15 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\nBagaimana Kak? Apakah budgetnya bisa disesuaikan untuk dapat spesifikasi ini? 😊",
+    "latency": 1821,
+    "success": true,
+    "timestamp": "2026-02-03T13:47:34.407Z"
+  },
+  {
+    "userMessage": "yang processornya intel core i7?",
+    "intent": "product_search",
+    "confidence": 0.9,
+    "ragUsed": false,
+    "toolUsed": "search_products",
+    "retrievedDocs": 0,
+    "citationCount": 0,
+    "response": "🔍 **Hasil Pencarian Produk**:\n\nSaya menemukan 5 produk yang cocok:\n\n**Acer Nitro 5**\n💰 Rp 9.999.000\n📦 Stok: 12 unit\n📝 Intel Core i5-11400H, 8GB DDR4...\n\n**HP ProBook 450 G9**\n💰 Rp 9.999.000\n📦 Stok: 11 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\n**MSI GF63 Thin**\n💰 Rp 8.999.000\n📦 Stok: 7 unit\n📝 Intel Core i5-11400H, 8GB DDR4...\n\n**Acer TravelMate P2**\n💰 Rp 8.499.000\n📦 Stok: 15 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\n**Lenovo ThinkBook 15**\n💰 Rp 7.999.000\n📦 Stok: 20 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\nBagaimana Kak? Apakah budgetnya bisa disesuaikan untuk dapat spesifikasi ini? 😊",
+    "latency": 790,
+    "success": true,
+    "timestamp": "2026-02-03T13:47:52.615Z"
+  },
+  {
+    "userMessage": "saya mau cari laptop 10 juta",
+    "intent": "product_search",
+    "confidence": 0.9,
+    "ragUsed": false,
+    "toolUsed": "search_products",
+    "retrievedDocs": 0,
+    "citationCount": 0,
+    "response": "🔍 **Hasil Pencarian Produk**:\n\nSaya menemukan 5 produk yang cocok:\n\n**Acer Nitro 5**\n💰 Rp 9.999.000\n📦 Stok: 12 unit\n📝 Intel Core i5-11400H, 8GB DDR4...\n\n**HP ProBook 450 G9**\n💰 Rp 9.999.000\n📦 Stok: 11 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\n**HP Pavilion Gaming**\n💰 Rp 9.499.000\n📦 Stok: 6 unit\n📝 AMD Ryzen 5 5600H, 16GB DDR4...\n\n**MSI GF63 Thin**\n💰 Rp 8.999.000\n📦 Stok: 7 unit\n📝 Intel Core i5-11400H, 8GB DDR4...\n\n**Acer TravelMate P2**\n💰 Rp 8.499.000\n📦 Stok: 15 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\nBagaimana Kak? Apakah budgetnya bisa disesuaikan untuk dapat spesifikasi ini? 😊",
+    "latency": 957,
+    "success": true,
+    "timestamp": "2026-02-03T13:48:06.002Z"
+  },
+  {
+    "userMessage": "yang processornya intel core i7?",
+    "intent": "product_search",
+    "confidence": 0.9,
+    "ragUsed": false,
+    "toolUsed": "search_products",
+    "retrievedDocs": 0,
+    "citationCount": 0,
+    "response": "🔍 **Hasil Pencarian Produk**:\n\nSaya menemukan 5 produk yang cocok:\n\n**Acer Nitro 5**\n💰 Rp 9.999.000\n📦 Stok: 12 unit\n📝 Intel Core i5-11400H, 8GB DDR4...\n\n**HP ProBook 450 G9**\n💰 Rp 9.999.000\n📦 Stok: 11 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\n**MSI GF63 Thin**\n💰 Rp 8.999.000\n📦 Stok: 7 unit\n📝 Intel Core i5-11400H, 8GB DDR4...\n\n**Acer TravelMate P2**\n💰 Rp 8.499.000\n📦 Stok: 15 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\n**Lenovo ThinkBook 15**\n💰 Rp 7.999.000\n📦 Stok: 20 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\nBagaimana Kak? Apakah budgetnya bisa disesuaikan untuk dapat spesifikasi ini? 😊",
+    "latency": 1644,
+    "success": true,
+    "timestamp": "2026-02-03T13:48:16.173Z"
+  },
+  {
+    "userMessage": "saya mau cari laptop yang 10 juta",
+    "intent": "product_search",
+    "confidence": 0.9,
+    "ragUsed": false,
+    "toolUsed": "search_products",
+    "retrievedDocs": 0,
+    "citationCount": 0,
+    "response": "🔍 **Hasil Pencarian Produk**:\n\nSaya menemukan 5 produk yang cocok:\n\n**Acer Nitro 5**\n💰 Rp 9.999.000\n📦 Stok: 12 unit\n📝 Intel Core i5-11400H, 8GB DDR4...\n\n**HP ProBook 450 G9**\n💰 Rp 9.999.000\n📦 Stok: 11 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\n**HP Pavilion Gaming**\n💰 Rp 9.499.000\n📦 Stok: 6 unit\n📝 AMD Ryzen 5 5600H, 16GB DDR4...\n\n**MSI GF63 Thin**\n💰 Rp 8.999.000\n📦 Stok: 7 unit\n📝 Intel Core i5-11400H, 8GB DDR4...\n\n**Acer TravelMate P2**\n💰 Rp 8.499.000\n📦 Stok: 15 unit\n📝 Intel Core i5-1235U, 8GB DDR4...\n\nBagaimana Kak? Apakah budgetnya bisa disesuaikan untuk dapat spesifikasi ini? 😊",
+    "latency": 1427,
+    "success": true,
+    "timestamp": "2026-02-03T13:48:57.461Z"
+  },
+  {
+    "userMessage": "yang core i7?",
+    "intent": "product_search",
+    "confidence": 0.9,
+    "ragUsed": false,
+    "toolUsed": "search_products",
+    "retrievedDocs": 0,
+    "citationCount": 0,
+    "response": "**Hasil Pencarian** 🔍\n\nMaaf Kak, saya tidak menemukan produk yang cocok dengan kriteria pencarian tersebut 😔\n\n**Saran:**\n• Coba kurangi filter harga\n• Gunakan kata kunci yang lebih umum (misal: \"laptop\" saja)\n• Cek kategori lain\n\nMau saya bantu carikan rekomendasi alternatif?",
+    "latency": 824,
+    "success": true,
+    "timestamp": "2026-02-03T13:49:02.653Z"
+  }
+]

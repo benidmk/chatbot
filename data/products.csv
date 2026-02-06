@@ -1,0 +1,259 @@
+product_id,name,category,brand,stock,price,processor,ram,storage,gpu,display,battery,camera,weight,warranty_months
+laptop-001,ASUS TUF Gaming F15,laptop,ASUS,3,14999000,Intel Core i7-12700H,16GB DDR5,512GB NVMe SSD,NVIDIA RTX 4060 8GB,15.6" FHD 144Hz,,,,24
+laptop-002,Acer Predator Helios 300,laptop,Acer,0,18999000,Intel Core i7-13700H,16GB DDR5,1TB NVMe SSD,NVIDIA RTX 4070 8GB,15.6" QHD 165Hz,,,,24
+laptop-003,Lenovo IdeaPad Gaming 3,laptop,Lenovo,5,11999000,AMD Ryzen 5 7535HS,16GB DDR5,512GB SSD,NVIDIA RTX 3050 4GB,15.6" FHD 120Hz,,,,24
+laptop-004,HP Victus 15,laptop,HP,8,10499000,Intel Core i5-12450H,16GB DDR4,512GB SSD,NVIDIA GTX 1650 4GB,15.6" FHD 144Hz,,,,12
+laptop-005,MSI Katana GF66,laptop,MSI,2,13799000,Intel Core i7-12650H,16GB DDR4,512GB NVMe,NVIDIA RTX 4050 6GB,15.6" FHD 144Hz,,,,24
+laptop-006,Dell G15 Gaming,laptop,Dell,4,12999000,Intel Core i5-13450HX,16GB DDR5,512GB SSD,NVIDIA RTX 3050 Ti 4GB,15.6" FHD 120Hz,,,,12
+laptop-007,ASUS ROG Strix G15,laptop,ASUS,1,24999000,AMD Ryzen 9 7945HX,32GB DDR5,1TB NVMe SSD,NVIDIA RTX 4070 8GB,15.6" QHD 240Hz,,,,24
+laptop-008,Acer Nitro 5,laptop,Acer,12,9999000,Intel Core i5-11400H,8GB DDR4,512GB SSD,NVIDIA GTX 1650 4GB,15.6" FHD 144Hz,,,,12
+laptop-009,Lenovo Legion 5 Pro,laptop,Lenovo,3,21999000,AMD Ryzen 7 7745HX,16GB DDR5,1TB SSD,NVIDIA RTX 4060 8GB,16" WQXGA 165Hz,,,,24
+laptop-010,MSI GF63 Thin,laptop,MSI,7,8999000,Intel Core i5-11400H,8GB DDR4,512GB SSD,NVIDIA GTX 1650 4GB,15.6" FHD 60Hz,,,,12
+laptop-011,HP Pavilion Gaming,laptop,HP,6,9499000,AMD Ryzen 5 5600H,16GB DDR4,512GB SSD,NVIDIA GTX 1650 4GB,15.6" FHD 144Hz,,,,12
+laptop-012,ASUS VivoBook Pro 15,laptop,ASUS,15,12499000,Intel Core i7-12650H,16GB DDR4,512GB NVMe,NVIDIA RTX 3050 4GB,15.6" FHD OLED,,,,12
+laptop-013,Acer Swift X,laptop,Acer,10,11999000,AMD Ryzen 7 5800U,16GB DDR4,512GB SSD,NVIDIA RTX 3050 Ti 4GB,14" FHD IPS,,,,12
+laptop-014,Lenovo ThinkBook 15,laptop,Lenovo,20,7999000,Intel Core i5-1235U,8GB DDR4,512GB SSD,Intel Iris Xe,15.6" FHD IPS,,,,12
+laptop-015,Dell Inspiron 15,laptop,Dell,18,6999000,Intel Core i3-1215U,8GB DDR4,256GB SSD,Intel UHD,15.6" FHD,,,,12
+laptop-016,HP 14s,laptop,HP,25,5499000,Intel Core i3-1115G4,4GB DDR4,256GB SSD,Intel UHD,14" HD,,,,12
+laptop-017,ASUS ZenBook 14,laptop,ASUS,8,13999000,Intel Core i7-1260P,16GB DDR5,512GB NVMe,Intel Iris Xe,14" OLED 2.8K,,,,24
+laptop-018,Acer Aspire 5,laptop,Acer,30,6499000,AMD Ryzen 5 5500U,8GB DDR4,512GB SSD,AMD Radeon,15.6" FHD,,,,12
+laptop-019,MacBook Air M2,laptop,Apple,5,16999000,Apple M2,8GB Unified,256GB SSD,Apple M2 GPU,13.6" Liquid Retina,,,,12
+laptop-020,MacBook Pro 14 M3,laptop,Apple,2,29999000,Apple M3 Pro,18GB Unified,512GB SSD,Apple M3 Pro GPU,14.2" Liquid Retina XDR,,,,12
+laptop-021,Lenovo Yoga Slim 7,laptop,Lenovo,6,11499000,AMD Ryzen 7 6800U,16GB DDR5,512GB SSD,AMD Radeon 680M,14" OLED 2.8K,,,,12
+laptop-022,MSI Modern 14,laptop,MSI,12,7999000,Intel Core i5-1235U,8GB DDR4,512GB SSD,Intel Iris Xe,14" FHD,,,,12
+laptop-023,Dell XPS 13,laptop,Dell,4,18999000,Intel Core i7-1360P,16GB DDR5,512GB NVMe,Intel Iris Xe,13.4" FHD+ Touch,,,,12
+laptop-024,HP Envy x360,laptop,HP,9,12999000,AMD Ryzen 7 5825U,16GB DDR4,512GB SSD,AMD Radeon,15.6" FHD Touch,,,,12
+laptop-025,ASUS ExpertBook B9,laptop,ASUS,3,21999000,Intel Core i7-1355U,16GB DDR5,1TB NVMe,Intel Iris Xe,14" FHD,,,,24
+laptop-026,Acer TravelMate P2,laptop,Acer,15,8499000,Intel Core i5-1235U,8GB DDR4,512GB SSD,Intel Iris Xe,15.6" FHD,,,,12
+laptop-027,Lenovo IdeaPad Slim 3,laptop,Lenovo,22,5999000,AMD Ryzen 5 5500U,8GB DDR4,512GB SSD,AMD Radeon,15.6" FHD,,,,12
+laptop-028,MSI Prestige 14 Evo,laptop,MSI,5,14999000,Intel Core i7-1280P,16GB DDR5,1TB NVMe,Intel Iris Xe,14" FHD,,,,24
+laptop-029,Dell Latitude 7430,laptop,Dell,7,17999000,Intel Core i7-1265U,16GB DDR5,512GB SSD,Intel Iris Xe,14" FHD Touch,,,,36
+laptop-030,HP ProBook 450 G9,laptop,HP,11,9999000,Intel Core i5-1235U,8GB DDR4,512GB SSD,Intel Iris Xe,15.6" FHD,,,,12
+laptop-031,ASUS ROG Zephyrus G14,laptop,ASUS,2,22999000,AMD Ryzen 9 7940HS,16GB DDR5,1TB NVMe,NVIDIA RTX 4060 8GB,14" QHD+ 165Hz,,,,24
+laptop-032,Razer Blade 15,laptop,Razer,1,34999000,Intel Core i7-13800H,16GB DDR5,1TB NVMe,NVIDIA RTX 4070 8GB,15.6" QHD 240Hz,,,,12
+laptop-033,Alienware m15 R7,laptop,Dell,2,28999000,Intel Core i9-12900HK,32GB DDR5,1TB SSD,NVIDIA RTX 4060 8GB,15.6" QHD 240Hz,,,,12
+laptop-034,Gigabyte AORUS 15,laptop,Gigabyte,3,19999000,Intel Core i7-12700H,16GB DDR4,1TB SSD,NVIDIA RTX 4050 6GB,15.6" FHD 144Hz,,,,24
+laptop-035,ASUS TUF Dash F15,laptop,ASUS,6,12999000,Intel Core i5-12450H,16GB DDR5,512GB SSD,NVIDIA RTX 3050 4GB,15.6" FHD 144Hz,,,,12
+laptop-036,Acer ConceptD 3,laptop,Acer,4,15999000,Intel Core i7-11800H,16GB DDR4,512GB SSD,NVIDIA RTX 3050 Ti 4GB,14" FHD IPS,,,,24
+laptop-037,Lenovo Legion Slim 5,laptop,Lenovo,8,16999000,AMD Ryzen 7 7840HS,16GB DDR5,512GB SSD,NVIDIA RTX 4050 6GB,16" WQXGA 165Hz,,,,24
+laptop-038,MSI Creator Z16,laptop,MSI,1,32999000,Intel Core i9-12900H,32GB DDR5,1TB NVMe,NVIDIA RTX 4060 8GB,16" QHD+ Touch,,,,24
+laptop-039,HP Omen 16,laptop,HP,5,18999000,Intel Core i7-13700HX,16GB DDR5,1TB SSD,NVIDIA RTX 4060 8GB,16.1" QHD 165Hz,,,,24
+laptop-040,Dell Precision 5570,laptop,Dell,2,29999000,Intel Core i7-12800H,32GB DDR5,1TB NVMe,NVIDIA RTX A2000 8GB,15.6" UHD+ Touch,,,,36
+smartphone-001,iPhone 15 Pro Max,smartphone,Apple,15,21999000,,,,,,5000mAh,48MP + 12MP + 12MP,240g,12
+smartphone-002,iPhone 15 Pro,smartphone,Apple,20,18999000,,,,,,3274mAh,48MP + 12MP + 12MP,187g,12
+smartphone-003,iPhone 15,smartphone,Apple,25,13999000,,,,,,3349mAh,48MP + 12MP,171g,12
+smartphone-004,iPhone 14,smartphone,Apple,18,10999000,,,,,,3279mAh,12MP + 12MP,172g,12
+smartphone-005,Samsung Galaxy S24 Ultra,smartphone,Samsung,12,19999000,,,,,,5000mAh,200MP + 50MP + 12MP + 10MP,233g,12
+smartphone-006,Samsung Galaxy S24+,smartphone,Samsung,16,15999000,,,,,,4900mAh,50MP + 12MP + 10MP,196g,12
+smartphone-007,Samsung Galaxy S24,smartphone,Samsung,22,12999000,,,,,,4000mAh,50MP + 12MP + 10MP,168g,12
+smartphone-008,Samsung Galaxy S23 FE,smartphone,Samsung,28,7999000,,,,,,4500mAh,50MP + 12MP + 8MP,209g,12
+smartphone-009,Samsung Galaxy A54,smartphone,Samsung,35,5499000,,,,,,5000mAh,50MP + 12MP + 5MP,202g,12
+smartphone-010,Samsung Galaxy A34,smartphone,Samsung,40,4299000,,,,,,5000mAh,48MP + 8MP + 5MP,199g,12
+smartphone-011,Xiaomi 14 Pro,smartphone,Xiaomi,10,13999000,,,,,,4880mAh,50MP + 50MP + 50MP,223g,12
+smartphone-012,Xiaomi 14,smartphone,Xiaomi,14,10999000,,,,,,4610mAh,50MP + 50MP + 50MP,193g,12
+smartphone-013,Xiaomi 13T Pro,smartphone,Xiaomi,18,7999000,,,,,,5000mAh,50MP + 50MP + 12MP,200g,12
+smartphone-014,Xiaomi Redmi Note 13 Pro,smartphone,Xiaomi,45,4299000,,,,,,5000mAh,200MP + 8MP + 2MP,187g,12
+smartphone-015,Xiaomi Redmi Note 13,smartphone,Xiaomi,50,2799000,,,,,,5000mAh,108MP + 8MP + 2MP,188g,12
+smartphone-016,OPPO Find X7 Ultra,smartphone,OPPO,8,16999000,,,,,,5000mAh,50MP + 50MP + 50MP + 50MP,221g,12
+smartphone-017,OPPO Reno 11 Pro,smartphone,OPPO,20,6999000,,,,,,4700mAh,50MP + 32MP + 8MP,181g,12
+smartphone-018,OPPO A78,smartphone,OPPO,38,2999000,,,,,,5000mAh,50MP + 2MP,188g,12
+smartphone-019,Vivo X100 Pro,smartphone,Vivo,6,14999000,,,,,,5400mAh,50MP + 50MP + 50MP,225g,12
+smartphone-020,Vivo V30 Pro,smartphone,Vivo,15,6999000,,,,,,5000mAh,50MP + 50MP + 12MP,188g,12
+smartphone-021,Vivo Y100,smartphone,Vivo,30,3499000,,,,,,5000mAh,50MP + 8MP + 2MP,190g,12
+smartphone-022,Google Pixel 8 Pro,smartphone,Google,10,16999000,,,,,,5050mAh,50MP + 48MP + 48MP,213g,12
+smartphone-023,Google Pixel 8,smartphone,Google,14,11999000,,,,,,4575mAh,50MP + 12MP,187g,12
+smartphone-024,OnePlus 12,smartphone,OnePlus,12,12999000,,,,,,5400mAh,50MP + 64MP + 48MP,220g,12
+smartphone-025,OnePlus 12R,smartphone,OnePlus,18,8999000,,,,,,5500mAh,50MP + 8MP + 2MP,207g,12
+smartphone-026,Realme GT 5 Pro,smartphone,Realme,16,7999000,,,,,,5400mAh,50MP + 50MP + 8MP,218g,12
+smartphone-027,Realme 12 Pro+,smartphone,Realme,25,4799000,,,,,,5000mAh,50MP + 64MP + 8MP,196g,12
+smartphone-028,Realme C55,smartphone,Realme,55,2199000,,,,,,5000mAh,64MP + 2MP,189g,12
+smartphone-029,Asus ROG Phone 8 Pro,smartphone,Asus,5,19999000,,,,,,5500mAh,50MP + 13MP + 5MP,225g,12
+smartphone-030,Asus Zenfone 10,smartphone,Asus,9,10999000,,,,,,4300mAh,50MP + 13MP,172g,12
+smartphone-031,Sony Xperia 1 V,smartphone,Sony,4,18999000,,,,,,5000mAh,48MP + 12MP + 12MP,187g,12
+smartphone-032,Motorola Edge 50 Pro,smartphone,Motorola,11,6999000,,,,,,4500mAh,50MP + 13MP + 10MP,186g,12
+smartphone-033,Nothing Phone 2,smartphone,Nothing,13,7999000,,,,,,4700mAh,50MP + 50MP,201g,12
+smartphone-034,Huawei Pura 70 Ultra,smartphone,Huawei,7,15999000,,,,,,5200mAh,50MP + 40MP + 50MP,226g,12
+smartphone-035,Honor Magic6 Pro,smartphone,Honor,9,12999000,,,,,,5600mAh,50MP + 180MP + 50MP,229g,12
+smartphone-036,Infinix Note 40 Pro,smartphone,Infinix,42,3299000,,,,,,5000mAh,108MP + 2MP + 2MP,190g,12
+smartphone-037,Tecno Camon 30 Pro,smartphone,Tecno,35,3799000,,,,,,5000mAh,50MP + 50MP + 2MP,198g,12
+smartphone-038,Poco F6 Pro,smartphone,Xiaomi,22,5999000,,,,,,5000mAh,50MP + 8MP + 2MP,209g,12
+smartphone-039,Poco X6 Pro,smartphone,Xiaomi,30,4299000,,,,,,5000mAh,64MP + 8MP + 2MP,186g,12
+smartphone-040,Poco M6 Pro,smartphone,Xiaomi,48,2499000,,,,,,5000mAh,64MP + 8MP + 2MP,179g,12
+monitor-001,LG 27" UltraGear Gaming,monitor,LG,7,4599000,,,,,,,,27" IPS QHD 165Hz,24
+monitor-002,Samsung Odyssey G5,monitor,Samsung,12,3999000,,,,,,,,27" VA QHD 144Hz,24
+monitor-003,ASUS TUF Gaming VG27AQ,monitor,ASUS,8,4299000,,,,,,,,27" IPS WQHD 165Hz,36
+monitor-004,Acer Nitro XV272U,monitor,Acer,15,3799000,,,,,,,,27" IPS WQHD 170Hz,24
+monitor-005,MSI Optix MAG274QRF,monitor,MSI,10,4799000,,,,,,,,27" IPS QHD 165Hz,36
+monitor-006,Dell S2722DGM,monitor,Dell,9,3499000,,,,,,,,27" VA QHD 165Hz,36
+monitor-007,BenQ MOBIUZ EX270QM,monitor,BenQ,6,5999000,,,,,,,,27" IPS QHD 240Hz,36
+monitor-008,ViewSonic VX2718-PC-MHD,monitor,ViewSonic,14,2799000,,,,,,,,27" VA FHD 165Hz,24
+monitor-009,AOC 24G2,monitor,AOC,20,1999000,,,,,,,,24" IPS FHD 144Hz,24
+monitor-010,HP X27q,monitor,HP,11,3299000,,,,,,,,27" IPS QHD 165Hz,36
+monitor-011,LG 24" UltraGear,monitor,LG,18,2499000,,,,,,,,24" IPS FHD 144Hz,24
+monitor-012,Samsung LS24AG320,monitor,Samsung,16,2199000,,,,,,,,24" VA FHD 144Hz,24
+monitor-013,ASUS ROG Swift PG279QM,monitor,ASUS,3,9999000,,,,,,,,27" IPS WQHD 240Hz,36
+monitor-014,Acer Predator XB273U,monitor,Acer,5,7499000,,,,,,,,27" IPS WQHD 170Hz,36
+monitor-015,MSI MAG321UPX,monitor,MSI,4,12999000,,,,,,,,32" IPS 4K 144Hz,36
+monitor-016,Dell UltraSharp U2723DE,monitor,Dell,7,6999000,,,,,,,,27" IPS QHD 60Hz,36
+monitor-017,LG 27UP850,monitor,LG,9,5499000,,,,,,,,27" IPS 4K 60Hz,36
+monitor-018,BenQ PD2725U,monitor,BenQ,6,8999000,,,,,,,,27" IPS 4K 60Hz,36
+monitor-019,ASUS ProArt PA278QV,monitor,ASUS,8,4999000,,,,,,,,27" IPS WQHD 75Hz,36
+monitor-020,Acer CB242Y,monitor,Acer,22,1499000,,,,,,,,24" IPS FHD 75Hz,24
+monitor-021,Samsung S24R350,monitor,Samsung,19,1799000,,,,,,,,24" IPS FHD 75Hz,24
+monitor-022,HP M24f,monitor,HP,17,1999000,,,,,,,,24" IPS FHD 75Hz,24
+monitor-023,LG 24MK430H,monitor,LG,25,1299000,,,,,,,,24" IPS FHD 75Hz,24
+monitor-024,ViewSonic VA2456-MHD,monitor,ViewSonic,21,1599000,,,,,,,,24" IPS FHD 75Hz,24
+monitor-025,AOC 27B2H,monitor,AOC,15,1999000,,,,,,,,27" IPS FHD 75Hz,24
+monitor-026,Dell P2422H,monitor,Dell,10,2799000,,,,,,,,24" IPS FHD 60Hz,36
+monitor-027,BenQ GW2480,monitor,BenQ,18,1699000,,,,,,,,24" IPS FHD 60Hz,24
+monitor-028,ASUS VA24EHE,monitor,ASUS,24,1399000,,,,,,,,24" IPS FHD 75Hz,24
+monitor-029,MSI Modern MD271P,monitor,MSI,13,2299000,,,,,,,,27" IPS FHD 75Hz,24
+monitor-030,Gigabyte M27Q,monitor,Gigabyte,8,3999000,,,,,,,,27" IPS QHD 170Hz,36
+tablet-001,iPad Pro 12.9 M2,tablet,Apple,8,17999000,,16GB,512GB,,,12MP + 10MP,682g,12
+tablet-002,iPad Air M2,tablet,Apple,12,9999000,,8GB,256GB,,,12MP,462g,12
+tablet-003,iPad 10th Gen,tablet,Apple,15,6499000,,4GB,64GB,,,12MP,477g,12
+tablet-004,Samsung Galaxy Tab S9 Ultra,tablet,Samsung,6,16999000,,12GB,256GB,,,13MP + 8MP,732g,12
+tablet-005,Samsung Galaxy Tab S9+,tablet,Samsung,10,13999000,,12GB,256GB,,,13MP + 8MP,581g,12
+tablet-006,Samsung Galaxy Tab S9,tablet,Samsung,14,9999000,,8GB,128GB,,,13MP + 8MP,498g,12
+tablet-007,Samsung Galaxy Tab A9+,tablet,Samsung,20,3299000,,4GB,64GB,,,8MP,480g,12
+tablet-008,Xiaomi Pad 6,tablet,Xiaomi,16,4699000,,8GB,128GB,,,13MP,490g,12
+tablet-009,Realme Pad 2,tablet,Realme,18,3299000,,8GB,128GB,,,8MP,518g,12
+tablet-010,Lenovo Tab P12,tablet,Lenovo,11,5999000,,8GB,256GB,,,13MP + 5MP,615g,12
+tablet-011,Huawei MatePad Pro,tablet,Huawei,7,8999000,,8GB,256GB,,,13MP + 8MP,449g,12
+tablet-012,Oppo Pad Air,tablet,Oppo,13,3799000,,4GB,64GB,,,8MP,440g,12
+tablet-013,Microsoft Surface Pro 9,tablet,Microsoft,5,17999000,Intel Core i7,16GB,512GB SSD,Intel Iris Xe,,10MP,878g,12
+tablet-014,Amazon Fire HD 10,tablet,Amazon,22,1999000,,3GB,32GB,,,5MP,465g,12
+tablet-015,Honor Pad 9,tablet,Honor,12,4299000,,8GB,128GB,,,13MP,555g,12
+camera-001,Canon EOS R6 Mark II,camera,Canon,4,44999000,,,,,,,24.2MP Full Frame,670g,12
+camera-002,Canon EOS R7,camera,Canon,6,24999000,,,,,,,32.5MP APS-C,612g,12
+camera-003,Canon EOS R50,camera,Canon,10,12999000,,,,,,,24.2MP APS-C,375g,12
+camera-004,Sony A7 IV,camera,Sony,5,39999000,,,,,,,33MP Full Frame,658g,12
+camera-005,Sony A7C,camera,Sony,7,28999000,,,,,,,24.2MP Full Frame,509g,12
+camera-006,Sony ZV-E10,camera,Sony,12,11999000,,,,,,,24.2MP APS-C,343g,12
+camera-007,Nikon Z6 III,camera,Nikon,3,42999000,,,,,,,24.5MP Full Frame,760g,12
+camera-008,Nikon Z5,camera,Nikon,8,22999000,,,,,,,24.3MP Full Frame,675g,12
+camera-009,Nikon Z fc,camera,Nikon,6,14999000,,,,,,,20.9MP APS-C,445g,12
+camera-010,Fujifilm X-T5,camera,Fujifilm,5,29999000,,,,,,,40.2MP APS-C,557g,12
+camera-011,Fujifilm X-S20,camera,Fujifilm,9,19999000,,,,,,,26.1MP APS-C,491g,12
+camera-012,Fujifilm X-A7,camera,Fujifilm,11,8999000,,,,,,,24.2MP APS-C,320g,12
+camera-013,Panasonic Lumix GH6,camera,Panasonic,4,34999000,,,,,,,25.2MP MFT,823g,12
+camera-014,Panasonic Lumix S5 II,camera,Panasonic,6,31999000,,,,,,,24.2MP Full Frame,740g,12
+camera-015,OM System OM-1,camera,OM,5,29999000,,,,,,,20MP MFT,599g,12
+keyboard-001,Logitech MX Keys,keyboard,Logitech,25,1999000,,,,,,,,810g,24
+keyboard-002,Logitech K380,keyboard,Logitech,45,499000,,,,,,,,423g,24
+keyboard-003,Razer BlackWidow V3,keyboard,Razer,18,2299000,,,,,,,,1310g,24
+keyboard-004,Corsair K70 RGB,keyboard,Corsair,15,2499000,,,,,,,,1200g,24
+keyboard-005,Keychron K8,keyboard,Keychron,22,1299000,,,,,,,,890g,12
+keyboard-006,Royal Kludge RK61,keyboard,Royal Kludge,35,599000,,,,,,,,550g,12
+keyboard-007,ASUS ROG Strix Scope,keyboard,ASUS,12,1799000,,,,,,,,1150g,24
+keyboard-008,SteelSeries Apex Pro,keyboard,SteelSeries,10,3999000,,,,,,,,1050g,24
+keyboard-009,HyperX Alloy Origins,keyboard,HyperX,20,1599000,,,,,,,,1090g,24
+keyboard-010,Ducky One 3,keyboard,Ducky,14,1899000,,,,,,,,940g,12
+mouse-001,Logitech MX Master 3S,mouse,Logitech,30,1799000,,,,,,,,141g,24
+mouse-002,Logitech G502 Hero,mouse,Logitech,28,799000,,,,,,,,121g,24
+mouse-003,Razer DeathAdder V3,mouse,Razer,22,1299000,,,,,,,,59g,24
+mouse-004,Razer Viper Ultimate,mouse,Razer,15,1899000,,,,,,,,74g,24
+mouse-005,SteelSeries Rival 3,mouse,SteelSeries,35,399000,,,,,,,,77g,24
+mouse-006,Corsair Dark Core RGB,mouse,Corsair,18,1499000,,,,,,,,142g,24
+mouse-007,ASUS ROG Gladius III,mouse,ASUS,20,999000,,,,,,,,79g,24
+mouse-008,HyperX Pulsefire Haste,mouse,HyperX,25,599000,,,,,,,,59g,24
+mouse-009,Logitech G Pro Wireless,mouse,Logitech,16,1999000,,,,,,,,80g,24
+mouse-010,Razer Basilisk V3,mouse,Razer,19,899000,,,,,,,,101g,24
+headphone-001,Sony WH-1000XM5,headphone,Sony,20,5499000,,,,,,,,250g,12
+headphone-002,Bose QuietComfort Ultra,headphone,Bose,15,6499000,,,,,,,,254g,12
+headphone-003,Sennheiser Momentum 4,headphone,Sennheiser,12,4999000,,,,,,,,293g,24
+headphone-004,JBL Tune 770NC,headphone,JBL,28,1299000,,,,,,,,220g,12
+headphone-005,Audio-Technica ATH-M50xBT2,headphone,Audio-Technica,18,3299000,,,,,,,,307g,12
+headphone-006,Beats Studio Pro,headphone,Apple,16,5299000,,,,,,,,260g,12
+headphone-007,Anker Soundcore Q45,headphone,Anker,25,1799000,,,,,,,,290g,12
+headphone-008,Edifier W820NB Plus,headphone,Edifier,22,899000,,,,,,,,274g,12
+headphone-009,Sony WH-CH720N,headphone,Sony,30,1899000,,,,,,,,192g,12
+headphone-010,Skullcandy Crusher Evo,headphone,Skullcandy,14,2299000,,,,,,,,304g,12
+tws-001,Apple AirPods Pro 2,tws,Apple,35,3799000,,,,,,,,5.3g per earbud,12
+tws-002,Sony WF-1000XM5,tws,Sony,28,3999000,,,,,,,,5.9g per earbud,12
+tws-003,Samsung Galaxy Buds2 Pro,tws,Samsung,32,2799000,,,,,,,,5.5g per earbud,12
+tws-004,Jabra Elite 85t,tws,Jabra,20,3299000,,,,,,,,7g per earbud,24
+tws-005,Bose QuietComfort Earbuds II,tws,Bose,18,4299000,,,,,,,,6.24g per earbud,12
+tws-006,Nothing Ear (2),tws,Nothing,25,1799000,,,,,,,,4.5g per earbud,12
+tws-007,Anker Soundcore Liberty 4,tws,Anker,40,1999000,,,,,,,,5.8g per earbud,12
+tws-008,Edifier NeoBuds Pro 2,tws,Edifier,30,1499000,,,,,,,,5.4g per earbud,12
+tws-009,Xiaomi Buds 4 Pro,tws,Xiaomi,35,1299000,,,,,,,,4.9g per earbud,12
+tws-010,Realme Buds Air 5 Pro,tws,Realme,45,899000,,,,,,,,4.3g per earbud,12
+smartwatch-001,Apple Watch Series 9,smartwatch,Apple,22,6999000,,,,,,,,38.7g,12
+smartwatch-002,Apple Watch SE 2,smartwatch,Apple,30,4299000,,,,,,,,32.9g,12
+smartwatch-003,Samsung Galaxy Watch 6,smartwatch,Samsung,25,4799000,,,,,,,,33.3g,12
+smartwatch-004,Samsung Galaxy Watch 6 Classic,smartwatch,Samsung,18,5799000,,,,,,,,52g,12
+smartwatch-005,Garmin Fenix 7,smartwatch,Garmin,12,11999000,,,,,,,,73g,12
+smartwatch-006,Fitbit Sense 2,smartwatch,Fitbit,20,3999000,,,,,,,,37.64g,12
+smartwatch-007,Amazfit GTR 4,smartwatch,Amazfit,28,2299000,,,,,,,,48g,12
+smartwatch-008,Huawei Watch GT 4,smartwatch,Huawei,24,2799000,,,,,,,,48g,12
+smartwatch-009,Xiaomi Watch S3,smartwatch,Xiaomi,26,2499000,,,,,,,,45g,12
+smartwatch-010,Oppo Watch 3 Pro,smartwatch,Oppo,16,3299000,,,,,,,,37g,12
+router-001,TP-Link Archer AX73,router,TP-Link,18,1499000,,,,,,,,580g,24
+router-002,ASUS RT-AX86U,router,ASUS,12,2999000,,,,,,,,814g,24
+router-003,Netgear Nighthawk RAX50,router,Netgear,14,2299000,,,,,,,,680g,12
+router-004,Xiaomi AX3000,router,Xiaomi,25,599000,,,,,,,,372g,12
+router-005,Linksys MR9600,router,Linksys,10,2799000,,,,,,,,730g,24
+storage-001,Samsung 980 Pro 1TB,storage,Samsung,22,1799000,,,1TB NVMe SSD,,,,,12
+storage-002,WD Black SN850X 1TB,storage,WD,18,1999000,,,1TB NVMe SSD,,,,,60
+storage-003,Crucial P3 Plus 1TB,storage,Crucial,25,999000,,,1TB NVMe SSD,,,,,60
+storage-004,Kingston NV2 1TB,storage,Kingston,30,799000,,,1TB NVMe SSD,,,,,36
+storage-005,Seagate BarraCuda 2TB,storage,Seagate,28,899000,,,2TB HDD 7200RPM,,,,,24
+storage-006,WD Blue 1TB HDD,storage,WD,32,549000,,,1TB HDD 7200RPM,,,,,24
+storage-007,SanDisk Extreme Portable 1TB,storage,SanDisk,20,1999000,,,1TB External SSD,,,,,36
+storage-008,Samsung T7 1TB,storage,Samsung,24,1699000,,,1TB External SSD,,,,,36
+storage-009,WD My Passport 2TB,storage,WD,26,1099000,,,2TB External HDD,,,,,24
+storage-010,Seagate Expansion 4TB,storage,Seagate,16,1599000,,,4TB External HDD,,,,,24
+ram-001,Corsair Vengeance DDR5 32GB,ram,Corsair,20,2499000,,32GB DDR5-5600,,,,,,24
+ram-002,G.Skill Trident Z5 32GB,ram,G.Skill,15,2799000,,32GB DDR5-6000,,,,,,24
+ram-003,Kingston Fury Beast 16GB DDR4,ram,Kingston,28,799000,,16GB DDR4-3200,,,,,,24
+ram-004,Crucial Ballistix 32GB DDR4,ram,Crucial,22,1299000,,32GB DDR4-3600,,,,,,24
+ram-005,Corsair Vengeance 16GB DDR4,ram,Corsair,30,699000,,16GB DDR4-3200,,,,,,24
+gpu-001,NVIDIA RTX 4090,gpu,NVIDIA,3,31999000,,,,,NVIDIA GeForce RTX 4090 24GB,,,36
+gpu-002,NVIDIA RTX 4080,gpu,NVIDIA,5,19999000,,,,,NVIDIA GeForce RTX 4080 16GB,,,36
+gpu-003,NVIDIA RTX 4070 Ti,gpu,NVIDIA,8,13999000,,,,,NVIDIA GeForce RTX 4070 Ti 12GB,,,36
+gpu-004,NVIDIA RTX 4060 Ti,gpu,NVIDIA,12,6999000,,,,,NVIDIA GeForce RTX 4060 Ti 8GB,,,36
+gpu-005,AMD Radeon RX 7900 XTX,gpu,AMD,6,15999000,,,,,AMD Radeon RX 7900 XTX 24GB,,,36
+gpu-006,AMD Radeon RX 7800 XT,gpu,AMD,10,8999000,,,,,AMD Radeon RX 7800 XT 16GB,,,36
+gpu-007,AMD Radeon RX 6700 XT,gpu,AMD,14,5999000,,,,,AMD Radeon RX 6700 XT 12GB,,,36
+powerbank-001,Anker PowerCore 20000mAh,powerbank,Anker,40,599000,,,,,,20000mAh,,365g,12
+powerbank-002,Xiaomi Power Bank 3 30000mAh,powerbank,Xiaomi,35,499000,,,,,,30000mAh,,579g,12
+powerbank-003,Baseus 65W 20000mAh,powerbank,Baseus,28,799000,,,,,,20000mAh,,445g,12
+powerbank-004,Samsung 25W 20000mAh,powerbank,Samsung,25,699000,,,,,,20000mAh,,398g,12
+powerbank-005,Aukey 20000mAh PD,powerbank,Aukey,32,549000,,,,,,20000mAh,,410g,12
+charger-001,Anker PowerPort III 65W,charger,Anker,35,499000,,,,,,,,120g,24
+charger-002,Baseus GaN 100W,charger,Baseus,28,799000,,,,,,,,186g,24
+charger-003,Ugreen Nexode 65W,charger,Ugreen,30,599000,,,,,,,,125g,24
+charger-004,Apple 20W USB-C,charger,Apple,40,349000,,,,,,,,58g,12
+charger-005,Samsung 45W Super Fast,charger,Samsung,32,499000,,,,,,,,95g,12
+cable-001,Anker USB-C to USB-C,cable,Anker,60,199000,,,,,,,,45g,24
+cable-002,Baseus 100W USB-C Cable,cable,Baseus,55,149000,,,,,,,,38g,12
+cable-003,Ugreen USB-C to Lightning,cable,Ugreen,48,249000,,,,,,,,42g,24
+cable-004,Apple USB-C to Lightning,cable,Apple,45,329000,,,,,,,,30g,12
+cable-005,Samsung USB-C Cable,cable,Samsung,50,99000,,,,,,,,35g,12
+hub-001,Anker USB-C Hub 7-in-1,hub,Anker,22,899000,,,,,,,,135g,24
+hub-002,Baseus USB-C Hub 11-in-1,hub,Baseus,18,1299000,,,,,,,,245g,24
+hub-003,Ugreen USB-C Hub 6-in-1,hub,Ugreen,25,699000,,,,,,,,98g,24
+hub-004,HyperDrive USB-C Hub,hub,HyperDrive,15,1599000,,,,,,,,165g,24
+webcam-001,Logitech C920,webcam,Logitech,20,1299000,,,,,,,1080p 30fps,,24
+webcam-002,Logitech Brio 4K,webcam,Logitech,12,2999000,,,,,,,4K 30fps,,24
+webcam-003,Razer Kiyo Pro,webcam,Razer,15,1899000,,,,,,,1080p 60fps,,24
+webcam-004,Microsoft LifeCam HD-3000,webcam,Microsoft,25,599000,,,,,,,720p 30fps,,12
+speaker-001,JBL Flip 6,speaker,JBL,28,1799000,,,,,,,,550g,12
+speaker-002,Sony SRS-XB43,speaker,Sony,18,2999000,,,,,,,,2950g,12
+speaker-003,Harman Kardon Onyx Studio 8,speaker,Harman Kardon,15,4299000,,,,,,,,3000g,12
+speaker-004,Bose SoundLink Revolve+,speaker,Bose,12,4999000,,,,,,,,910g,12
+speaker-005,Anker Soundcore Motion+,speaker,Anker,25,1499000,,,,,,,,1050g,12
+printer-001,Canon PIXMA G3020,printer,Canon,15,2299000,,,,,,,,,12
+printer-002,Epson L3250,printer,Epson,18,2399000,,,,,,,,,12
+printer-003,HP DeskJet 2776,printer,HP,20,1499000,,,,,,,,,12
+printer-004,Brother DCP-T720DW,printer,Brother,12,2699000,,,,,,,,,12
+projector-001,Epson EB-X06,projector,Epson,8,5999000,,,,,,,,2.5kg,12
+projector-002,BenQ MH535,projector,BenQ,6,6499000,,,,,,,,2.3kg,12
+projector-003,Xiaomi Mi Smart Projector 2,projector,Xiaomi,10,7999000,,,,,,,,1.3kg,12
+controller-001,Xbox Wireless Controller,controller,Microsoft,25,899000,,,,,,,,287g,12
+controller-002,PlayStation 5 DualSense,controller,Sony,22,999000,,,,,,,,280g,12
+controller-003,Nintendo Switch Pro Controller,controller,Nintendo,18,899000,,,,,,,,246g,12
+microphone-001,Blue Yeti USB,microphone,Blue,16,1899000,,,,,,,,,12
+microphone-002,HyperX QuadCast,microphone,HyperX,14,1699000,,,,,,,,,24
+microphone-003,Rode NT-USB Mini,microphone,Rode,12,1499000,,,,,,,,,24
